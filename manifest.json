@@ -1,0 +1,11 @@
+{
+	"id": "comical-rhymes",
+	"name": "Comical Rhymes",
+	"version": "1.0.0",
+	"minAppVersion": "1.7.2",
+	"description": "Find rhymes, explore syllable groups, and copy words to the clipboard.",
+	"author": "Obsidian",
+	"authorUrl": "https://obsidian.md",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
